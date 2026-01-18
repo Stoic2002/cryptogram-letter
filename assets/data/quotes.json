@@ -1,0 +1,599 @@
+{
+    "quotes": [
+        {
+            "id": "p001",
+            "text": "Bangsa yang besar adalah bangsa yang menghormati jasa para pahlawannya",
+            "author": "Soekarno",
+            "category": "pahlawan",
+            "difficulty": 1
+        },
+        {
+            "id": "p002",
+            "text": "Perjuanganku lebih mudah karena melawan penjajah",
+            "author": "Bung Hatta",
+            "category": "pahlawan",
+            "difficulty": 1
+        },
+        {
+            "id": "p003",
+            "text": "Jangan sekali-kali melupakan sejarah",
+            "author": "Soekarno",
+            "category": "pahlawan",
+            "difficulty": 1
+        },
+        {
+            "id": "p004",
+            "text": "Kemerdekaan adalah jembatan emas",
+            "author": "Soekarno",
+            "category": "pahlawan",
+            "difficulty": 1
+        },
+        {
+            "id": "p005",
+            "text": "Terkadang kesulitan harus kamu rasakan terlebih dulu sebelum kebahagiaan",
+            "author": "R.A. Kartini",
+            "category": "pahlawan",
+            "difficulty": 2
+        },
+        {
+            "id": "p006",
+            "text": "Tugas kita bukan untuk berhasil tetapi untuk mencoba",
+            "author": "Ki Hajar Dewantara",
+            "category": "pahlawan",
+            "difficulty": 2
+        },
+        {
+            "id": "p007",
+            "text": "Ing ngarsa sung tuladha ing madya mangun karsa tut wuri handayani",
+            "author": "Ki Hajar Dewantara",
+            "category": "pahlawan",
+            "difficulty": 3
+        },
+        {
+            "id": "p008",
+            "text": "Kejahatan terjadi karena orang baik tidak melakukan apa-apa",
+            "author": "Jenderal Sudirman",
+            "category": "pahlawan",
+            "difficulty": 2
+        },
+        {
+            "id": "p009",
+            "text": "Robek-robeklah badanku tetapi jiwaku dilindungi merah putih",
+            "author": "Jenderal Sudirman",
+            "category": "pahlawan",
+            "difficulty": 3
+        },
+        {
+            "id": "p010",
+            "text": "Pemuda adalah bangsa",
+            "author": "Soekarno",
+            "category": "pahlawan",
+            "difficulty": 1
+        },
+        {
+            "id": "p011",
+            "text": "Beri aku sepuluh pemuda niscaya akan kuguncangkan dunia",
+            "author": "Soekarno",
+            "category": "pahlawan",
+            "difficulty": 2
+        },
+        {
+            "id": "p012",
+            "text": "Gantungkan cita-citamu setinggi langit",
+            "author": "Soekarno",
+            "category": "pahlawan",
+            "difficulty": 1
+        },
+        {
+            "id": "p013",
+            "text": "Lebih baik diasingkan daripada menyerah pada penjajah",
+            "author": "Bung Hatta",
+            "category": "pahlawan",
+            "difficulty": 2
+        },
+        {
+            "id": "p014",
+            "text": "Kita tidak boleh pernah berhenti berbicara kebenaran",
+            "author": "Bung Hatta",
+            "category": "pahlawan",
+            "difficulty": 2
+        },
+        {
+            "id": "p015",
+            "text": "Pendidikan adalah senjata paling mematikan di dunia",
+            "author": "Nelson Mandela",
+            "category": "pahlawan",
+            "difficulty": 2
+        },
+        {
+            "id": "p016",
+            "text": "Jadilah seperti karang di lautan yang kuat dihantam ombak",
+            "author": "Soekarno",
+            "category": "pahlawan",
+            "difficulty": 2
+        },
+        {
+            "id": "p017",
+            "text": "Selama masih ada akal dan semangat maka manusia tidak akan pernah kalah",
+            "author": "Tan Malaka",
+            "category": "pahlawan",
+            "difficulty": 3
+        },
+        {
+            "id": "p018",
+            "text": "Habis gelap terbitlah terang",
+            "author": "R.A. Kartini",
+            "category": "pahlawan",
+            "difficulty": 1
+        },
+        {
+            "id": "p019",
+            "text": "Kemerdekaan adalah hak segala bangsa",
+            "author": "Soekarno",
+            "category": "pahlawan",
+            "difficulty": 1
+        },
+        {
+            "id": "p020",
+            "text": "Raihlah ilmu dan untuk meraih ilmu belajarlah untuk tenang dan sabar",
+            "author": "Umar bin Khattab",
+            "category": "pahlawan",
+            "difficulty": 3
+        },
+        {
+            "id": "m001",
+            "text": "Kesuksesan diukur dari keberanian dalam menghadapi kegagalan",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 2
+        },
+        {
+            "id": "m002",
+            "text": "Satu-satunya batasan adalah pikiran kita sendiri",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 1
+        },
+        {
+            "id": "m003",
+            "text": "Mimpi tidak memiliki tanggal kedaluwarsa",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 1
+        },
+        {
+            "id": "m004",
+            "text": "Jadilah perubahan yang ingin kamu lihat di dunia",
+            "author": "Mahatma Gandhi",
+            "category": "motivasi",
+            "difficulty": 2
+        },
+        {
+            "id": "m005",
+            "text": "Kemenangan yang seindah-indahnya adalah menaklukkan diri sendiri",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 2
+        },
+        {
+            "id": "m006",
+            "text": "Jangan malu karena gagal, malulah jika tidak pernah mencoba",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 2
+        },
+        {
+            "id": "m007",
+            "text": "Waktu tidak pernah menunggu siapapun",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 1
+        },
+        {
+            "id": "m008",
+            "text": "Membaca adalah jendela dunia",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 1
+        },
+        {
+            "id": "m009",
+            "text": "Bekerja keras dalam diam biarkan kesuksesan berbicara",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 2
+        },
+        {
+            "id": "m010",
+            "text": "Setiap hari adalah kesempatan baru untuk menjadi lebih baik",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 2
+        },
+        {
+            "id": "m011",
+            "text": "Kegagalan adalah keberhasilan yang tertunda",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 1
+        },
+        {
+            "id": "m012",
+            "text": "Jangan menunggu terinspirasi untuk memulai",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 1
+        },
+        {
+            "id": "m013",
+            "text": "Sukses adalah perjalanan bukan tujuan akhir",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 1
+        },
+        {
+            "id": "m014",
+            "text": "Hidup ini singkat jangan habiskan untuk menyesal",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 2
+        },
+        {
+            "id": "m015",
+            "text": "Lakukan yang terbaik hari ini untuk hari esok yang lebih baik",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 2
+        },
+        {
+            "id": "m016",
+            "text": "Tantangan adalah apa yang membuat hidup menarik",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 1
+        },
+        {
+            "id": "m017",
+            "text": "Orang sukses adalah orang yang tidak pernah berhenti belajar",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 2
+        },
+        {
+            "id": "m018",
+            "text": "Jangan takut untuk bermimpi besar dan berani gagal",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 2
+        },
+        {
+            "id": "m019",
+            "text": "Sebuah perjalanan dimulai dengan satu langkah pertama",
+            "author": "Lao Tzu",
+            "category": "motivasi",
+            "difficulty": 2
+        },
+        {
+            "id": "m020",
+            "text": "Kesabaran adalah kunci menuju kesuksesan",
+            "author": "Anonim",
+            "category": "motivasi",
+            "difficulty": 1
+        },
+        {
+            "id": "e001",
+            "text": "Pendidikan adalah senjata paling ampuh untuk mengubah dunia",
+            "author": "Nelson Mandela",
+            "category": "pendidikan",
+            "difficulty": 2
+        },
+        {
+            "id": "e002",
+            "text": "Investasi terbaik adalah investasi ilmu",
+            "author": "Anonim",
+            "category": "pendidikan",
+            "difficulty": 1
+        },
+        {
+            "id": "e003",
+            "text": "Belajar tanpa berpikir adalah usaha yang sia-sia",
+            "author": "Konfusius",
+            "category": "pendidikan",
+            "difficulty": 2
+        },
+        {
+            "id": "e004",
+            "text": "Ilmu tanpa amal bagaikan pohon tanpa buah",
+            "author": "Anonim",
+            "category": "pendidikan",
+            "difficulty": 1
+        },
+        {
+            "id": "e005",
+            "text": "Orang bijak belajar dari kesalahan orang lain",
+            "author": "Anonim",
+            "category": "pendidikan",
+            "difficulty": 1
+        },
+        {
+            "id": "e006",
+            "text": "Guru yang baik adalah mereka yang mengajarkan cara berpikir bukan apa yang harus dipikirkan",
+            "author": "Anonim",
+            "category": "pendidikan",
+            "difficulty": 3
+        },
+        {
+            "id": "e007",
+            "text": "Tidak ada batasan bagi seseorang yang terus belajar",
+            "author": "Anonim",
+            "category": "pendidikan",
+            "difficulty": 2
+        },
+        {
+            "id": "e008",
+            "text": "Pendidikan bukan persiapan untuk hidup tetapi hidup itu sendiri",
+            "author": "John Dewey",
+            "category": "pendidikan",
+            "difficulty": 2
+        },
+        {
+            "id": "e009",
+            "text": "Tujuan pendidikan adalah menggantikan pikiran kosong dengan pikiran terbuka",
+            "author": "Malcolm Forbes",
+            "category": "pendidikan",
+            "difficulty": 3
+        },
+        {
+            "id": "e010",
+            "text": "Buku adalah jendela dunia",
+            "author": "Anonim",
+            "category": "pendidikan",
+            "difficulty": 1
+        },
+        {
+            "id": "e011",
+            "text": "Pengetahuan adalah harta yang tak dapat dicuri",
+            "author": "Anonim",
+            "category": "pendidikan",
+            "difficulty": 1
+        },
+        {
+            "id": "e012",
+            "text": "Belajar adalah proses seumur hidup yang tidak pernah berakhir",
+            "author": "Anonim",
+            "category": "pendidikan",
+            "difficulty": 2
+        },
+        {
+            "id": "e013",
+            "text": "Siapa yang tidak mau belajar tidak akan pernah menjadi orang yang benar-benar terpelajar",
+            "author": "Kahlil Gibran",
+            "category": "pendidikan",
+            "difficulty": 3
+        },
+        {
+            "id": "e014",
+            "text": "Pendidikan formal akan memberimu penghasilan sedangkan belajar mandiri akan memberimu kekayaan",
+            "author": "Jim Rohn",
+            "category": "pendidikan",
+            "difficulty": 3
+        },
+        {
+            "id": "e015",
+            "text": "Satu-satunya cara untuk belajar adalah dengan melakukan",
+            "author": "Anonim",
+            "category": "pendidikan",
+            "difficulty": 1
+        },
+        {
+            "id": "f001",
+            "text": "Sahabat sejati ada saat kamu membutuhkan bukan hanya saat senang",
+            "author": "Anonim",
+            "category": "persahabatan",
+            "difficulty": 2
+        },
+        {
+            "id": "f002",
+            "text": "Teman yang baik adalah mereka yang membuatmu menjadi lebih baik",
+            "author": "Anonim",
+            "category": "persahabatan",
+            "difficulty": 2
+        },
+        {
+            "id": "f003",
+            "text": "Persahabatan tidak dihitung dari lamanya waktu tetapi dari ketulusannya",
+            "author": "Anonim",
+            "category": "persahabatan",
+            "difficulty": 2
+        },
+        {
+            "id": "f004",
+            "text": "Satu sahabat yang tulus lebih berharga dari seribu kenalan",
+            "author": "Anonim",
+            "category": "persahabatan",
+            "difficulty": 2
+        },
+        {
+            "id": "f005",
+            "text": "Bersama kita kuat sendiri kita lemah",
+            "author": "Anonim",
+            "category": "persahabatan",
+            "difficulty": 1
+        },
+        {
+            "id": "f006",
+            "text": "Teman sejati seperti bintang yang tidak selalu terlihat namun selalu ada",
+            "author": "Anonim",
+            "category": "persahabatan",
+            "difficulty": 2
+        },
+        {
+            "id": "f007",
+            "text": "Sahabat adalah keluarga yang kita pilih sendiri",
+            "author": "Anonim",
+            "category": "persahabatan",
+            "difficulty": 1
+        },
+        {
+            "id": "f008",
+            "text": "Persahabatan sejati tidak pernah mengenal jarak dan waktu",
+            "author": "Anonim",
+            "category": "persahabatan",
+            "difficulty": 2
+        },
+        {
+            "id": "f009",
+            "text": "Dalam kesunyian kita menemukan siapa sahabat sejati kita",
+            "author": "Anonim",
+            "category": "persahabatan",
+            "difficulty": 2
+        },
+        {
+            "id": "f010",
+            "text": "Sahabat mengenalmu dan tetap mencintaimu apa adanya",
+            "author": "Anonim",
+            "category": "persahabatan",
+            "difficulty": 2
+        },
+        {
+            "id": "f011",
+            "text": "Kekuatan persahabatan terletak pada kepercayaan dan kejujuran",
+            "author": "Anonim",
+            "category": "persahabatan",
+            "difficulty": 2
+        },
+        {
+            "id": "f012",
+            "text": "Teman yang mengkritik dengan jujur lebih berharga dari yang memuji dengan dusta",
+            "author": "Anonim",
+            "category": "persahabatan",
+            "difficulty": 3
+        },
+        {
+            "id": "f013",
+            "text": "Persahabatan yang dibangun di atas kepentingan akan runtuh saat kepentingan itu hilang",
+            "author": "Anonim",
+            "category": "persahabatan",
+            "difficulty": 3
+        },
+        {
+            "id": "f014",
+            "text": "Sahabat mendengarkan apa yang kamu katakan dan memahami apa yang tidak kamu ucapkan",
+            "author": "Anonim",
+            "category": "persahabatan",
+            "difficulty": 3
+        },
+        {
+            "id": "f015",
+            "text": "Sebuah persahabatan yang indah dimulai dari senyuman yang tulus",
+            "author": "Anonim",
+            "category": "persahabatan",
+            "difficulty": 2
+        },
+        {
+            "id": "l001",
+            "text": "Cinta sejati tidak pernah meminta balasan",
+            "author": "Anonim",
+            "category": "cinta",
+            "difficulty": 1
+        },
+        {
+            "id": "l002",
+            "text": "Cinta bukan hanya perasaan tetapi juga tindakan",
+            "author": "Anonim",
+            "category": "cinta",
+            "difficulty": 1
+        },
+        {
+            "id": "l003",
+            "text": "Waktu dan jarak tidak akan memisahkan dua hati yang saling mencinta",
+            "author": "Anonim",
+            "category": "cinta",
+            "difficulty": 2
+        },
+        {
+            "id": "l004",
+            "text": "Cinta tanpa pengorbanan adalah cinta yang tidak tulus",
+            "author": "Anonim",
+            "category": "cinta",
+            "difficulty": 2
+        },
+        {
+            "id": "l005",
+            "text": "Kasih sayang orang tua tidak akan pernah ada habisnya",
+            "author": "Anonim",
+            "category": "cinta",
+            "difficulty": 2
+        },
+        {
+            "id": "l006",
+            "text": "Cinta tidak memandang rupa tetapi melihat hati",
+            "author": "Anonim",
+            "category": "cinta",
+            "difficulty": 1
+        },
+        {
+            "id": "l007",
+            "text": "Mencintai seseorang berarti menerima kelebihan dan kekurangannya",
+            "author": "Anonim",
+            "category": "cinta",
+            "difficulty": 2
+        },
+        {
+            "id": "l008",
+            "text": "Cinta yang tulus akan selalu menemukan jalannya kembali",
+            "author": "Anonim",
+            "category": "cinta",
+            "difficulty": 2
+        },
+        {
+            "id": "l009",
+            "text": "Kebahagiaan terbesar adalah ketika orang yang kamu cintai juga mencintaimu",
+            "author": "Anonim",
+            "category": "cinta",
+            "difficulty": 3
+        },
+        {
+            "id": "l010",
+            "text": "Cinta adalah ketika kebahagiaan orang lain lebih penting dari kebahagiaanmu sendiri",
+            "author": "Anonim",
+            "category": "cinta",
+            "difficulty": 3
+        },
+        {
+            "id": "l011",
+            "text": "Rindu adalah bukti bahwa cinta itu nyata",
+            "author": "Anonim",
+            "category": "cinta",
+            "difficulty": 1
+        },
+        {
+            "id": "l012",
+            "text": "Cinta sejati tidak pernah memiliki akhir yang bahagia karena cinta sejati tidak pernah berakhir",
+            "author": "Anonim",
+            "category": "cinta",
+            "difficulty": 3
+        },
+        {
+            "id": "l013",
+            "text": "Jatuh cinta adalah hal yang mudah tetapi mempertahankannya adalah seni",
+            "author": "Anonim",
+            "category": "cinta",
+            "difficulty": 2
+        },
+        {
+            "id": "l014",
+            "text": "Cinta adalah bahasa yang bisa dimengerti tanpa kata-kata",
+            "author": "Anonim",
+            "category": "cinta",
+            "difficulty": 2
+        },
+        {
+            "id": "l015",
+            "text": "Hati yang penuh cinta selalu akan menemukan kebahagiaan",
+            "author": "Anonim",
+            "category": "cinta",
+            "difficulty": 2
+        }
+    ]
+}
